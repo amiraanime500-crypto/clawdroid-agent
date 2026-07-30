@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ClawDroid</string>
+    <string name="app_tagline">Your autonomous AI agent on Android</string>
+    <string name="settings">Settings</string>
+    <string name="models">Models</string>
+    <string name="canvas">Canvas</string>
+    <string name="chat_hint">Message ClawDroid…</string>
+    <string name="gateway_title">Gateway Service</string>
+    <string name="gateway_desc">Keep agent running in background</string>
+    <string name="autostart_title">Auto-start on boot</string>
+    <string name="autostart_desc">Start agent after device reboot</string>
+    <string name="provider_section">LLM Providers</string>
+    <string name="about_section">About</string>
+    <string name="version">1.0.0 — Nebula</string>
+</resources>
